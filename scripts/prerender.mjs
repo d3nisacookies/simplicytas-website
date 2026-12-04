@@ -34,6 +34,12 @@ for (const page of pages) {
     `<meta name="twitter:title" content="${esc(page.title)}" />`,
     `<meta name="twitter:description" content="${esc(page.description)}" />`,
   ];
+  // Insights articles are kept out of search results for now (they will be rewritten).
+  // "follow" keeps their links crawlable; robots.txt must NOT block them, or crawlers
+  // never see this tag. The /insights/ listing page itself stays indexed.
+  if (page.url.startsWith('/insights/') && page.url !== '/insights/') {
+    tags.push(`<meta name="robots" content="noindex, follow" />`);
+  }
   if (page.jsonLd) {
     tags.push(`<script type="application/ld+json">${JSON.stringify(page.jsonLd).replace(/</g, '\\u003c')}</script>`);
   }

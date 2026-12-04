@@ -23,7 +23,7 @@ export const pageSeo = {
   '/how-we-help/': {
     title: 'How We Help | Data360 and Enterprise360',
     description:
-      'Start with Data360: find where your data disagrees with itself, score confidence in every number, and name an owner. Add Procure360 and more as you need them.',
+      'Start with Data360: find where your data disagrees with itself, score confidence in every number, and name an owner. Add more as you need them.',
   },
   '/results/': {
     title: 'Results | Reporting, shared services and transformation',
