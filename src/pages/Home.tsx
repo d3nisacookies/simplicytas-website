@@ -526,7 +526,7 @@ export default function Home() {
             <div className="diff-block">
               <h2 className="diff-label">{"What makes this different"}</h2>
               <div className="diff-text">
-                {"Every engagement draws on four products, Data360, Procure360, Portfolio360, and Governance360, each built on the same nine-module diagnostic sequence, from source data classification through to business case and roadmap. The products are the scaffold. What we bring is the judgment to know which findings matter, which numbers are telling the truth, and what to do about it first."}
+                {"Every engagement starts with Data360. Portfolio360 and Governance360 are coming. The products are the scaffold. What we bring is the judgment to know which findings matter, which numbers are telling the truth, and what to do about it first."}
               </div>
               <a className="case-cta" href="/how-we-help/" style={{ marginTop: "16px" }}>
                 {"See the Enterprise360 Suite "}
